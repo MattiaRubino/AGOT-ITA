@@ -1,0 +1,195 @@
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+REPORT CANDIDATE #start AGOT modifiche
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+AGOT_OLD_EN:     D:\Traduzioni\AGOT-ITA\agot_0_4_35_1\replace\english
+AGOT_NEW_EN:     D:\Traduzioni\AGOT-ITA\agot_0_4_37\replace\english
+VANILLA_NEW_EN:  D:\Traduzioni\CK3-traduzione-ita\script\english_1_19_0_6
+IGNORED_TOP_LEVEL_DIRS: agot
+
+REGOLA:
+  Guarda SOLO key attive normali. Le righe commentate con # sono ignorate.
+  Il ciclo principale guarda SOLO i file AGOT OLD/NEW.
+  Vanilla serve solo come filtro.
+  Segnala se AGOT_NEW != AGOT_OLD e AGOT_NEW != VANILLA_NEW.
+  Segnala key/file nuovi AGOT se non coincidono col VANILLA_NEW.
+  Segnala key mancanti solo se c'erano in AGOT_OLD e ci sono ancora in VANILLA_NEW.
+  Nel dettaglio stampa path completo + key, non la riga localization intera.
+
+File AGOT OLD:         167
+File AGOT NEW:         167
+File AGOT comuni:      167
+File nuovi in AGOT:    0
+File rimossi da AGOT:  0
+File VANILLA NEW:      1,170
+Candidati totali:      16
+Key AGOT mancanti:     0
+
+CANDIDATI PER TIPO:
+  - AGOT_CHANGED_OVERRIDE: 16
+
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+0A) FILE PRESENTI IN AGOT_NEW MA NON IN AGOT_OLD
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+
+— Nessun file nuovo AGOT.
+
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+0B) FILE PRESENTI IN AGOT_OLD MA NON IN AGOT_NEW
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+
+— Nessun file rimosso da AGOT.
+
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+1) CANDIDATI DA CONTROLLARE / METTERE IN #start AGOT modifiche
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+
+[1] AGOT_CHANGED_OVERRIDE
+KEY: building_quarries_05_desc
+NEW AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_37\replace\english\buildings_l_english.yml | line 482
+OLD AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_35_1\replace\english\buildings_l_english.yml | line 480
+VANILLA NEW PATH: D:\Traduzioni\CK3-traduzione-ita\script\english_1_19_0_6\buildings_l_english.yml | line 416
+DETAILS: Key attiva cambiata tra AGOT_OLD e AGOT_NEW; AGOT_NEW è diverso anche da VANILLA_NEW, quindi candidata AGOT modifiche.
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+[2] AGOT_CHANGED_OVERRIDE
+KEY: innovation_bannus_desc
+NEW AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_37\replace\english\culture\cultural_innovations_l_english.yml | line 85
+OLD AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_35_1\replace\english\culture\cultural_innovations_l_english.yml | line 85
+VANILLA NEW PATH: D:\Traduzioni\CK3-traduzione-ita\script\english_1_19_0_6\culture\cultural_innovations_l_english.yml | line 81
+DETAILS: Key attiva cambiata tra AGOT_OLD e AGOT_NEW; AGOT_NEW è diverso anche da VANILLA_NEW, quindi candidata AGOT modifiche.
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+[3] AGOT_CHANGED_OVERRIDE
+KEY: can_appoint_chief_eunuch_name_tt
+NEW AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_37\replace\english\culture\traditions\cultural_traditions_l_english.yml | line 1498
+OLD AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_35_1\replace\english\culture\traditions\cultural_traditions_l_english.yml | line 1496
+VANILLA NEW PATH: D:\Traduzioni\CK3-traduzione-ita\script\english_1_19_0_6\culture\traditions\cultural_traditions_l_english.yml | line 1474
+DETAILS: Key attiva cambiata tra AGOT_OLD e AGOT_NEW; AGOT_NEW è diverso anche da VANILLA_NEW, quindi candidata AGOT modifiche.
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+[4] AGOT_CHANGED_OVERRIDE
+KEY: fp2_struggle.0900.opening.iberian
+NEW AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_37\replace\english\dlc\fp2\dlc_fp2_events_amalgamated_l_english.yml | line 126
+OLD AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_35_1\replace\english\dlc\fp2\dlc_fp2_events_amalgamated_l_english.yml | line 126
+VANILLA NEW PATH: D:\Traduzioni\CK3-traduzione-ita\script\english_1_19_0_6\dlc\fp2\dlc_fp2_events_amalgamated_l_english.yml | line 110
+DETAILS: Key attiva cambiata tra AGOT_OLD e AGOT_NEW; AGOT_NEW è diverso anche da VANILLA_NEW, quindi candidata AGOT modifiche.
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+[5] AGOT_CHANGED_OVERRIDE
+KEY: fp2_struggle.0911.desc
+NEW AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_37\replace\english\dlc\fp2\dlc_fp2_events_amalgamated_l_english.yml | line 172
+OLD AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_35_1\replace\english\dlc\fp2\dlc_fp2_events_amalgamated_l_english.yml | line 172
+VANILLA NEW PATH: D:\Traduzioni\CK3-traduzione-ita\script\english_1_19_0_6\dlc\fp2\dlc_fp2_events_amalgamated_l_english.yml | line 132
+DETAILS: Key attiva cambiata tra AGOT_OLD e AGOT_NEW; AGOT_NEW è diverso anche da VANILLA_NEW, quindi candidata AGOT modifiche.
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+[6] AGOT_CHANGED_OVERRIDE
+KEY: good_stone_research_title
+NEW AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_37\replace\english\dlc\fp2\dlc_fp2_events_amalgamated_l_english.yml | line 693
+OLD AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_35_1\replace\english\dlc\fp2\dlc_fp2_events_amalgamated_l_english.yml | line 693
+VANILLA NEW PATH: D:\Traduzioni\CK3-traduzione-ita\script\english_1_19_0_6\dlc\fp2\dlc_fp2_events_amalgamated_l_english.yml | line 499
+DETAILS: Key attiva cambiata tra AGOT_OLD e AGOT_NEW; AGOT_NEW è diverso anche da VANILLA_NEW, quindi candidata AGOT modifiche.
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+[7] AGOT_CHANGED_OVERRIDE
+KEY: CHEAPER_HUNTS_AND_FEASTS
+NEW AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_37\replace\english\effects_l_english.yml | line 2418
+OLD AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_35_1\replace\english\effects_l_english.yml | line 2417
+VANILLA NEW PATH: D:\Traduzioni\CK3-traduzione-ita\script\english_1_19_0_6\effects_l_english.yml | line 2309
+DETAILS: Key attiva cambiata tra AGOT_OLD e AGOT_NEW; AGOT_NEW è diverso anche da VANILLA_NEW, quindi candidata AGOT modifiche.
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+[8] AGOT_CHANGED_OVERRIDE
+KEY: activity_pulse_action_guest_friendship
+NEW AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_37\replace\english\event_localization\activities\activity_system_l_english.yml | line 10
+OLD AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_35_1\replace\english\event_localization\activities\activity_system_l_english.yml | line 8
+VANILLA NEW PATH: D:\Traduzioni\CK3-traduzione-ita\script\english_1_19_0_6\event_localization\activities\activity_system_l_english.yml | line 8
+DETAILS: Key attiva cambiata tra AGOT_OLD e AGOT_NEW; AGOT_NEW è diverso anche da VANILLA_NEW, quindi candidata AGOT modifiche.
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+[9] AGOT_CHANGED_OVERRIDE
+KEY: activity_pulse_action_guest_insulted
+NEW AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_37\replace\english\event_localization\activities\activity_system_l_english.yml | line 14
+OLD AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_35_1\replace\english\event_localization\activities\activity_system_l_english.yml | line 10
+VANILLA NEW PATH: D:\Traduzioni\CK3-traduzione-ita\script\english_1_19_0_6\event_localization\activities\activity_system_l_english.yml | line 10
+DETAILS: Key attiva cambiata tra AGOT_OLD e AGOT_NEW; AGOT_NEW è diverso anche da VANILLA_NEW, quindi candidata AGOT modifiche.
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+[10] AGOT_CHANGED_OVERRIDE
+KEY: game_concept_complete_control_desc
+NEW AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_37\replace\english\game_concepts_l_english.yml | line 1479
+OLD AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_35_1\replace\english\game_concepts_l_english.yml | line 1477
+VANILLA NEW PATH: D:\Traduzioni\CK3-traduzione-ita\script\english_1_19_0_6\game_concepts_l_english.yml | line 1442
+DETAILS: Key attiva cambiata tra AGOT_OLD e AGOT_NEW; AGOT_NEW è diverso anche da VANILLA_NEW, quindi candidata AGOT modifiche.
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+[11] AGOT_CHANGED_OVERRIDE
+KEY: game_concept_complete_control_region_desc
+NEW AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_37\replace\english\game_concepts_l_english.yml | line 1485
+OLD AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_35_1\replace\english\game_concepts_l_english.yml | line 1481
+VANILLA NEW PATH: D:\Traduzioni\CK3-traduzione-ita\script\english_1_19_0_6\game_concepts_l_english.yml | line 1446
+DETAILS: Key attiva cambiata tra AGOT_OLD e AGOT_NEW; AGOT_NEW è diverso anche da VANILLA_NEW, quindi candidata AGOT modifiche.
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+[12] AGOT_CHANGED_OVERRIDE
+KEY: expected_to_pay_tribute
+NEW AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_37\replace\english\gui\specialinteractions_l_english.yml | line 120
+OLD AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_35_1\replace\english\gui\specialinteractions_l_english.yml | line 118
+VANILLA NEW PATH: D:\Traduzioni\CK3-traduzione-ita\script\english_1_19_0_6\gui\specialinteractions_l_english.yml | line 114
+DETAILS: Key attiva cambiata tra AGOT_OLD e AGOT_NEW; AGOT_NEW è diverso anche da VANILLA_NEW, quindi candidata AGOT modifiche.
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+[13] AGOT_CHANGED_OVERRIDE
+KEY: dlc_tgp_grand_canal_3_region
+NEW AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_37\replace\english\regions_l_english.yml | line 203
+OLD AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_35_1\replace\english\regions_l_english.yml | line 203
+VANILLA NEW PATH: D:\Traduzioni\CK3-traduzione-ita\script\english_1_19_0_6\regions_l_english.yml | line 197
+DETAILS: Key attiva cambiata tra AGOT_OLD e AGOT_NEW; AGOT_NEW è diverso anche da VANILLA_NEW, quindi candidata AGOT modifiche.
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+[14] AGOT_CHANGED_OVERRIDE
+KEY: trait_education_martial_5
+NEW AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_37\replace\english\traits_l_english.yml | line 110
+OLD AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_35_1\replace\english\traits_l_english.yml | line 142
+VANILLA NEW PATH: D:\Traduzioni\CK3-traduzione-ita\script\english_1_19_0_6\traits_l_english.yml | line 80
+DETAILS: Key attiva cambiata tra AGOT_OLD e AGOT_NEW; AGOT_NEW è diverso anche da VANILLA_NEW, quindi candidata AGOT modifiche.
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+[15] AGOT_CHANGED_OVERRIDE
+KEY: trait_education_martial_5_desc
+NEW AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_37\replace\english\traits_l_english.yml | line 111
+OLD AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_35_1\replace\english\traits_l_english.yml | line 143
+VANILLA NEW PATH: D:\Traduzioni\CK3-traduzione-ita\script\english_1_19_0_6\traits_l_english.yml | line 81
+DETAILS: Key attiva cambiata tra AGOT_OLD e AGOT_NEW; AGOT_NEW è diverso anche da VANILLA_NEW, quindi candidata AGOT modifiche.
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+[16] AGOT_CHANGED_OVERRIDE
+KEY: trait_education_martial_5_character_desc
+NEW AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_37\replace\english\traits_l_english.yml | line 112
+OLD AGOT PATH: D:\Traduzioni\AGOT-ITA\agot_0_4_35_1\replace\english\traits_l_english.yml | line 144
+VANILLA NEW PATH: D:\Traduzioni\CK3-traduzione-ita\script\english_1_19_0_6\traits_l_english.yml | line 82
+DETAILS: Key attiva cambiata tra AGOT_OLD e AGOT_NEW; AGOT_NEW è diverso anche da VANILLA_NEW, quindi candidata AGOT modifiche.
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+2) KEY ATTIVE PRESENTI IN AGOT_OLD MA NON PIÙ ATTIVE IN AGOT_NEW, E ANCORA PRESENTI IN VANILLA_NEW
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+
+— Nessuna key AGOT mancante trovata.
+
